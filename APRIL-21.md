@@ -1,1 +1,1 @@
-test
+Idag har jag försökt att börja med kodandet och började med spelplanen, googlat och försökt förstå vad som behövs i en spelplan och i en spelplan lämpad för sänka skepp.
