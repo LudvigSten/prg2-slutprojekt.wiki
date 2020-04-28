@@ -1,0 +1,1 @@
+Jobbat med GUI, läst om GUI och försökt fixa GUI kod. Nästa lektion har jag tänkt försöka få knapparna i GUI att göra som jag vill.
