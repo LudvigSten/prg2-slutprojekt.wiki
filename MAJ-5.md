@@ -1,0 +1,1 @@
+Har försökt få JButtons att lyssna. Gått sisådär, suttit fast ett bra tag och har ännu inte fått det att fungera som jag tänkt. Kommer försöka jobba utanför lektionstid för att få det att fungera. Vad jag fortsätter med nästa lektion kommer bero på hur mycket jag arbetar utanför lektion.
